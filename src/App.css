@@ -1,0 +1,5 @@
+/* In your main CSS file */
+main {
+  margin-top: 80px; /* Adjust this to match your Navbar's height */
+  min-height: calc(100vh - 80px); /* Ensures page fills the screen */
+}

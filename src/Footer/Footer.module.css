@@ -1,0 +1,72 @@
+/* Footer.css */
+.footer {
+  background-color: #0a0f1e; /* Deep dark navy */
+  color: #94a3b8; /* Muted gray text */
+  padding: 80px 20px 30px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Logo Styling */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.logoText {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.logoAccent {
+  color: #6366f1; /* Purple/Indigo color */
+}
+
+/* Headers */
+.footer h4 {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Links and Text */
+.footerLinks ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footerLinks li:hover {
+  color: #6366f1;
+}
+
+.footerContact p {
+  margin-bottom: 12px;
+}
+
+/* Copyright line */
+.footerCopyright {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid #1e293b;
+  font-size: 0.85rem;
+  color: #475569;
+}

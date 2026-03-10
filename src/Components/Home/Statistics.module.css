@@ -1,0 +1,47 @@
+.statsContainer {
+  background-color: #5d46ff; /* The brand purple */
+  display: flex;
+  justify-content: space-around; /* Distributes items evenly */
+  align-items: center;
+  padding: 60px 0;
+  color: white;
+  width: 100%;
+}
+
+.statsContent {
+  width: 100%;
+  max-width: 1200px; /* Keeps numbers from spreading too far on wide screens */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statItem h2 {
+  font-size: clamp(32px, 5vw, 48px); /* Responsive font size */
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+.statItem p {
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 0.9; /* Slight transparency for the label text */
+  margin: 0;
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 768px) {
+  .statsContainer {
+    flex-direction: column; /* Stack them on small screens */
+    gap: 40px;
+    padding: 50px 20px;
+  }
+  
+  .statItem h2 {
+    font-size: 36px;
+  }
+}

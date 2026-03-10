@@ -1,0 +1,72 @@
+.serviceContainer {
+  padding: 100px 20px 60px 20px;
+  background-color: #fbfbfe;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  margin-top: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 120px 0px 80px 0px;
+ 
+}
+
+.serviceWrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Badge Styling */
+.serviceBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f0f3ff; /* Very light lavender/blue */
+  color: #4f46e5; /* Brand Indigo */
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.badgeIcon {
+  fill: #4f46e5; /* Solid color for the sparkle */
+}
+
+/* Title Styling */
+.serviceTitle {
+  font-size: 3.5rem;
+  font-weight: 850; 
+  color: #0f172a; 
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+/* Highlighted Text */
+.serviceTitle span {
+  color: #6366f1; /* Bright Indigo */
+}
+
+/* Description Styling */
+.serviceDescription {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #64748b; /* Muted slate grey */
+  max-width: 700px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .serviceTitle {
+    font-size: 2.5rem;
+  }
+  
+  .serviceDescription br {
+    display: none; /* Let text flow naturally on small screens */
+  }
+}

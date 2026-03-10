@@ -1,0 +1,85 @@
+.loginContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 20px 60px 20px; /* Extra top padding for Navbar */
+  background-color: #f8f9fa;
+  font-family: 'Inter', sans-serif;
+}
+
+.loginContent {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+
+.loginContent h2 {
+  margin-bottom: 24px;
+  color: #1a1a1a;
+  font-size: 1.8rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.formContent {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.formContent label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #4a4a4a;
+}
+
+.formContent input {
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.formContent input:focus {
+  outline: none;
+  border-color: #5d46ff;
+  box-shadow: 0 0 0 3px rgba(93, 70, 255, 0.1);
+}
+
+.formContent button {
+  background-color: #5d46ff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.formContent button:hover {
+  background-color: #4b38cc;
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustment for name fields */
+@media (min-width: 600px) {
+  /* If you want First and Last name side-by-side, 
+     wrap them in a div in your JSX and use this: */
+  .nameRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+}

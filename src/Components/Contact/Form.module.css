@@ -1,0 +1,156 @@
+.formContainer {
+  display: flex;
+  gap: 80px;
+  padding: 60px;
+  font-family: 'Inter', sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Side Styling */
+.formWrapper {
+  flex: 1;
+}
+
+.formTitle {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.formItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* The light blue circle for icons */
+.initialBox {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f2ff; /* Light bluish tint */
+}
+
+.itemText h2 {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+  font-weight: 400;
+}
+
+.itemText p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+  color: #1a1a1a;
+}
+
+/* Business Hours Box */
+.formBox {
+  background: linear-gradient(135deg, #5d46ff, #6f5cff);
+  color: white;
+  padding: 20px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+}
+
+.formBox h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hours {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dayRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Day text */
+.dayRow h2 {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.9);
+  margin: 0;
+}
+
+/* Time text */
+.dayRow p {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.9);
+  margin: 0;
+}
+/* Right Side Form Styling */
+.formRight {
+  flex: 2;
+}
+
+.formDetails {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 20px;
+}
+
+/* Make Message (textarea) span both columns */
+.formDetails label:nth-of-type(5),
+.formDetails textarea {
+  grid-column: span 2;
+}
+
+.formDetails div {
+  display: flex;
+  flex-direction: column;
+}
+
+.formDetails label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.formDetails input, 
+.formDetails select, 
+.formDetails textarea {
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+.formDetails textarea {
+  height: 150px;
+  resize: none;
+}
+
+.btn {
+  margin-top: 25px;
+}
+
+.btn button {
+  background-color: #5d46ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}

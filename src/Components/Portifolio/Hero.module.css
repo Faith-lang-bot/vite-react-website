@@ -1,0 +1,54 @@
+.portifolioContainer {
+  width: 100%;
+  padding: 80px 20px;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.portifolioWrapper {
+  max-width: 800px;
+}
+
+/* The small floating badge */
+.portifolioBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f0f2ff; /* Very light purple tint */
+  padding: 6px 16px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+
+.portifolioBadge span {
+  color: #5d46ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* The Main Heading */
+.porifolioTitle {
+  font-size: 64px;          /* Large, impactful size */
+  font-weight: 800;         /* Extra bold */
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  letter-spacing: -2px;     /* Tight letter spacing for modern look */
+  line-height: 1.1;
+}
+
+.porifolioTitle span {
+  color: #5d46ff;           /* Signature SparkStudio purple */
+}
+
+/* The Subtext */
+.portifolioDescription {
+  font-size: 18px;
+  color: #64748b;           /* Muted slate gray */
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}

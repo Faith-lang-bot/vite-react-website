@@ -1,0 +1,100 @@
+.loginContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Push down so it's not behind the navbar */
+  padding-top: 100px; 
+  background-color: #f8f9fa;
+  font-family: 'Inter', sans-serif;
+}
+
+.loginContent {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.loginContent h2 {
+  margin-bottom: 24px;
+  color: #1a1a1a;
+  font-size: 1.8rem;
+}
+
+.formContent {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.formContent label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #4a4a4a;
+}
+
+.formContent input {
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formContent input:focus {
+  outline: none;
+  border-color: #5d46ff;
+  box-shadow: 0 0 0 3px rgba(93, 70, 255, 0.1);
+}
+
+.loginBtn {
+  background-color: #5d46ff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.loginBtn:hover {
+  background-color: #4b38cc;
+  transform: translateY(-1px);
+}
+
+.loginBtn:active {
+  transform: translateY(0);
+}
+
+.signupLink {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.signupLink a {
+  color: #5d46ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signupLink a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustment */
+@media (max-width: 480px) {
+  .loginContent {
+    margin: 0 20px;
+    padding: 30px 20px;
+  }
+}

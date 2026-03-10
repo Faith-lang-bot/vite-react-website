@@ -1,0 +1,84 @@
+.build {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+.buildTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.buildText {
+  color: #64748b;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+/* Button Container */
+.buildBtns {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+/* Primary Button (Purple) */
+.btnPrimary {
+  background-color: #4f46e5; /* Indigo/Purple */
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.btnPrimary:hover {
+  background-color: #4338ca;
+}
+
+/* Secondary Button (Outline) */
+.btnSecondary {
+  background-color: white;
+  color: #0f172a;
+  padding: 14px 28px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.btnSecondary:hover {
+  background-color: #f8fafc;
+}
+
+/* Feature List (Horizontal) */
+.buildFeaturesContainer {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.buildParas {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.buildParas p {
+  color: #94a3b8; /* Muted grey for the text */
+  margin: 0;
+  font-size: 0.95rem;
+}

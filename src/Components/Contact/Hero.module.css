@@ -1,0 +1,63 @@
+/* Hero.css */
+
+.heroContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh; /* Adjust based on your layout */
+  background: radial-gradient(circle at top, #fdfdff 0%, #f4f6ff 100%);
+ padding: 100px 20px 60px 20px;
+  text-align: center;
+  font-family: 'Inter', sans-serif; /* Ensuring a modern sans-serif look */
+}
+
+.heroWrapper {
+  max-width: 800px;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+  margin: 0 auto;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #edebff;
+  color: #5d46ff;
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.heroTitle {
+  font-size: 64px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  letter-spacing: -1.5px;
+}
+
+.heroTitle .highlight {
+  color: #5d46ff;
+}
+
+.heroDecription {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #71717a;
+  font-weight: 400;
+}
+
+/* Optional: Smooth fade-in animation */
+.heroContent {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

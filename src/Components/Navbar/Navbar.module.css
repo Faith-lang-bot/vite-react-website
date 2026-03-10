@@ -1,0 +1,218 @@
+.navbarSection {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  width: 90%;
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo Styling */
+.navbarTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbarTitle h1 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.navbarTitle span {
+  color: #5d46ff; /* The "Studio" purple */
+}
+
+/* Navigation Links */
+.navMenu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navMenu li a {
+  text-decoration: none;
+  color: #4a5568;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+
+.navMenu a:hover {
+  color: #5d46ff;
+}
+
+/* Active Link Styling (Matching the "Home" highlight in your image) */
+.navMenu li :global(.active) {
+  background-color: #eef0ff;
+  color: #5d46ff;
+  border-radius: 8px;
+}
+
+/* Button Styling */
+.btn button {
+  background-color: #5d46ff;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 50px; /* Pill shape */
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.contactBtn{
+  padding:10px 18px;
+  background:#5d46ff;
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:500;
+    gap: 90px;
+     justify-content: space-between;
+}
+
+.loginBtn{
+  padding: 8px 18px;
+  border: 1px solid #5d46ff;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #5d46ff;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* LOGIN HOVER */
+.loginBtn:hover{
+  background:#5d46ff;
+  color:white;
+}
+
+.signupBtn{
+  padding: 8px 18px;
+  border: 1px solid #5d46ff;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #5d46ff;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* SIGNUP HOVER */
+.signupBtn:hover{
+  background:#4b36d6;
+  transform: translateY(-1px);
+}
+
+ .btn {
+    display: none;
+    align-items: center;
+    display: flex;
+    gap: 12px;
+  }
+
+.btn button:hover {
+  background-color: #4a38cc;
+}
+
+/* Mobile Toggle - Hidden by default */
+.navbarIcons {
+  display: none;
+  cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbarIcons {
+    display: block;
+    z-index: 100;
+  }
+
+  
+  .btn {
+    display: none;
+    align-items: center;
+    display: flex;
+    gap: 12px;
+  }
+
+ 
+  .navMenu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+    gap: 10px;
+  }
+ .navMenuOpen {
+    display: flex;
+    z-index: 99;
+  }
+.navMenu li {
+    width: 100%;
+  }
+
+  .navMenu li a {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+
+  .navMenu li a.active {
+    background-color: #f0f3ff;
+    color: #5d46ff;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    padding: 10px 15px;
+  }
+
+  .navbarTitle h1 {
+    font-size: 18px;
+  }
+
+  .btn button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .navbarTitle span {
+    display: none;
+  }
+}

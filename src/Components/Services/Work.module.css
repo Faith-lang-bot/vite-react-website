@@ -1,0 +1,102 @@
+/* Work.module.css */
+
+.workContainer {
+    padding: 60px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fbfbfe;
+    text-align: center;
+}
+
+.workHeader {
+    margin-bottom: 50px;
+}
+
+.mainTitle {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.subTitle {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Container for the cards */
+.workContent {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+/* The horizontal line connecting the cards */
+.workContent::before {
+    content: "";
+    position: absolute;
+    top: 35px; /* Aligns with the vertical center of the blue circles */
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background-color: #e0e7ff;
+    z-index: 0;
+}
+
+.workItem {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    padding: 40px 25px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    text-align: left;
+    position: relative;
+    z-index: 1;
+}
+
+/* The Blue Number Circles */
+.initialBox {
+    background-color: #4f46e5; /* Signature indigo/purple */
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px; /* Slightly rounded corners */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.workItem h2 {
+    font-size: 1.25rem;
+    color: #111;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.workItem p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 768px) {
+    .workContent::before {
+        display: none; /* Hide line on mobile as items stack */
+    }
+    .workItem {
+        max-width: 100%;
+    }
+}

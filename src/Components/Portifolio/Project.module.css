@@ -1,0 +1,70 @@
+.projectContainer {
+  width: 100%;
+  padding: 100px 20px;       /* Plenty of vertical space as seen in the design */
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.projectWrapper {
+  max-width: 700px;          /* Restrict width to match the centered look */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.projectTitle {
+  font-size: 42px;           /* Large, bold heading */
+  font-weight: 800;
+  color: #0f172a;            /* Deep dark blue/black */
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+
+.projectDescription {
+  font-size: 18px;
+  color: #64748b;            /* Muted slate gray to match the Hero style */
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 550px;
+  margin: 0 auto;
+}
+.projectBtn{
+   background-color: #5d46ff; /* Signature SparkStudio purple */
+  color: white;
+  border: none;
+  text-decoration: none;
+  padding: 16px 32px;        /* Large, clickable area */
+  border-radius: 14px;       /* Modern squircle/rounded look */
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.projectBtn button {
+  background-color: #5d46ff; /* Signature SparkStudio purple */
+  color: white;
+  border: none;
+  text-decoration: none;
+  padding: 16px 32px;        /* Large, clickable area */
+  border-radius: 14px;       /* Modern squircle/rounded look */
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.projectBtn button:hover {
+  background-color: #4b36e0;
+  transform: translateY(-2px); /* Subtle lift on hover */
+}

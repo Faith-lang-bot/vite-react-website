@@ -1,0 +1,65 @@
+.reviews {
+  background-color: #f8fafc; /* Subtle gray background from screenshot */
+  padding: 100px 20px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.reviewsTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 60px;
+}
+
+.reviewsGrid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reviewsCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 45px 35px; /* Generous padding for that "airy" feel */
+  width: 360px;
+  min-height: 340px; /* Forces the longer/taller length */
+  text-align: left;
+  display: flex;
+  flex-direction: column; /* Stack children vertically */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.starsRow {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 25px;
+}
+
+.reviewText {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+.clientInfo {
+  margin-top: auto; /* This pushes the name/role to the bottom */
+}
+
+.clientName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 4px 0;
+}
+
+.clientRole {
+  font-size: 0.9rem;
+  color: #94a3b8; /* Lighter gray for the title */
+  margin: 0;
+}
