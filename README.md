@@ -1,38 +1,46 @@
 💼 SparkStudio Agency
 
 📌 Overview
-A professional business website for a digital agency, built with a modern aesthetic including smooth scrolling and glassmorphism design.
+A modern digital agency website showcasing professional UI design, smooth scrolling, and glassmorphism aesthetics. Built to demonstrate front-end design and branding skills.
+
+🔥 Key Highlights
+Glassmorphism UI implementation
+Smooth scrolling and transitions
+Strong visual hierarchy
+Clean and minimal design system
 
 🚀 Features
-💡 Modern agency landing page
-✨ Glassmorphism UI design
-🎯 Call-to-action sections
+💡 Agency service sections
+🎯 Strong call-to-action components
+✨ Smooth scrolling effects
 📱 Fully responsive layout
-⚡ Smooth scrolling experience
+
+🧠 What I Learned
+Advanced CSS styling techniques
+Designing modern UI systems
+Enhancing user experience with animations
 
 🛠️ Tech Stack
 React
 JavaScript
 CSS Modules
+📸 Preview
 
-📂 Project Structure
-src/
- ├── components/
- ├── pages/
- ├── assets/
- └── styles
- 
-▶️ Getting Started
-git clone <your-repo-link>
+🌐 Live Demo
+
+👉https://vite-react-website-phi.vercel.app/
+
+💻 GitHub Repository
+
+👉 https://github.com/faith-lang-bot/sparkstudio-agency
+
+⚙️ Installation
+git clone https://github.com/your-username/sparkstudio-agency.git
 cd sparkstudio-agency
 npm install
 npm run dev
 
-🌐 Live Demo
-
-View Live Demo: https://vite-react-website-phi.vercel.app/
-
 📌 Future Improvements
-Contact form backend integration
-CMS for content management
-Animation enhancements
+Contact form integration (backend)
+CMS integration
+Advanced animations (Framer Motion)
