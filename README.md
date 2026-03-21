@@ -1,16 +1,38 @@
-# React + Vite
+💼 SparkStudio Agency
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Overview
+A professional business website for a digital agency, built with a modern aesthetic including smooth scrolling and glassmorphism design.
 
-Currently, two official plugins are available:
+🚀 Features
+💡 Modern agency landing page
+✨ Glassmorphism UI design
+🎯 Call-to-action sections
+📱 Fully responsive layout
+⚡ Smooth scrolling experience
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠️ Tech Stack
+React
+JavaScript
+CSS Modules
 
-## React Compiler
+📂 Project Structure
+src/
+ ├── components/
+ ├── pages/
+ ├── assets/
+ └── styles
+ 
+▶️ Getting Started
+git clone <your-repo-link>
+cd sparkstudio-agency
+npm install
+npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🌐 Live Demo
 
-## Expanding the ESLint configuration
+View Live Demo: https://vite-react-website-phi.vercel.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 Future Improvements
+Contact form backend integration
+CMS for content management
+Animation enhancements
