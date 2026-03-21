@@ -32,10 +32,10 @@ CSS Modules
 
 💻 GitHub Repository
 
-👉 https://github.com/faith-lang-bot/sparkstudio-agency
+👉 https://github.com/Faith-lang-bot/vite-react-website
 
 ⚙️ Installation
-git clone https://github.com/your-username/sparkstudio-agency.git
+git clone https://github.com/Faith-lang-bot/vite-react-website.git
 cd sparkstudio-agency
 npm install
 npm run dev
